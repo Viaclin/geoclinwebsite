@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geoclin: randomisation, trial supply and pharma ERP for emerging biotech</title>
+<meta name="description" content="Geoclin IRT randomises patients and keeps every site supplied. Geoclin ERP plans, makes, releases and ships the product. One platform, built for emerging biotech.">
+<link rel="canonical" href="https://geoclin.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Geoclin">
+<meta property="og:title" content="Geoclin: randomisation, trial supply and pharma ERP for emerging biotech">
+<meta property="og:description" content="Geoclin IRT randomises patients and keeps every site supplied. Geoclin ERP plans, makes, releases and ships the product. One platform, built for emerging biotech.">
+<meta property="og:url" content="https://geoclin.com/">
+<meta property="og:image" content="https://geoclin.com/media/GeoclinShare.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Sora;src:url(fonts/sora.woff2) format("woff2");font-weight:100 800;font-display:swap}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1F5FE0;outline-offset:2px}
+header a:focus-visible,#demo a:focus-visible,footer a:focus-visible{outline-color:#9BE4FF}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0B1230;background:#FFFFFF}
+a{color:#1F5FE0}a:hover{color:#0B1230}
+.nv a:hover,.ft a:hover{color:#FFFFFF}
+.run{animation:run 9s linear infinite}
+@keyframes run{from{left:0}to{left:100%}}
+@media (prefers-reduced-motion: reduce){.run{animation:none}}
+@media (max-width: 1100px){.trk{display:none}}
+</style>
+</head>
+<body>
+<div style="overflow-x: clip">
+
+<header style="position: relative; min-height: 780px; background: radial-gradient(110% 90% at 76% 34%, #10246B 0%, #081238 46%, #050A24 100%); color: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+<canvas data-motion="lattice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+<nav class="nv" aria-label="Main" style="position: relative; max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; width: 100%; padding-block: 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px">
+<a href="#top" style="display: flex; align-items: center; gap: 11px; color: #FFFFFF; text-decoration: none; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: 0.08em"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true" style="flex: none"><path d="M41 16A9 9 0 0 0 32 7H16A9 9 0 0 0 7 16V32A9 9 0 0 0 16 41H32A9 9 0 0 0 41 32V24H31" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round"></path><circle cx="24" cy="24" r="4.2" fill="#9BE4FF"></circle></svg>GEOCLIN</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 30px">
+<a href="irt.html" style="color: #C9D6F5; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">Geoclin IRT</a><a href="erp.html" style="color: #C9D6F5; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">Geoclin ERP</a><a href="#compliance" style="color: #C9D6F5; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">Compliance</a><a href="#how" style="color: #C9D6F5; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">How it works</a>
+<a href="#demo" style="display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 26px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px; min-height: 44px; padding: 0 20px; font-size: 15px; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.4)">Book a demo</a>
+</div>
+</nav>
+<div id="top" style="position: relative; max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; width: 100%; padding-block: clamp(56px, 9vw, 120px) 220px; display: flex; flex-direction: column; gap: 26px; flex: 1">
+<h1 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 500; font-size: clamp(42px, 6.2vw, 84px); line-height: 1.02; letter-spacing: -0.035em; max-width: 720px; text-wrap: balance">From first patient to global launch.</h1>
+<p style="margin: 0; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.55; color: #C9D6F5; max-width: 520px; text-wrap: pretty">Geoclin IRT randomises patients and keeps every site supplied. Geoclin ERP plans, makes, releases and ships the product. One platform, built for emerging biotech.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="#demo" style="display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 26px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px; background: #FFFFFF; color: #050A24">Book a demo</a><a href="#products" style="display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 26px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.4)">See the products</a></div>
+</div>
+</header>
+
+<section style="background: #FFFFFF; padding-block: clamp(72px, 9vw, 140px) clamp(40px, 5vw, 72px)">
+<div style="max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; display: flex; flex-direction: column; gap: clamp(40px, 5vw, 72px)">
+<p style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 400; font-size: clamp(26px, 3.2vw, 42px); line-height: 1.2; letter-spacing: -0.03em; max-width: 1000px; text-wrap: balance">Two systems hold most of the truth about a medicine in development: the IRT that randomises patients and ships kits, and the ERP that makes, releases and pays for the product. Most small companies join them with spreadsheets.</p>
+<p style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 500; font-size: clamp(26px, 3.2vw, 42px); line-height: 1.2; letter-spacing: -0.03em; margin-top: calc(-1 * clamp(16px, 3vw, 44px))">Geoclin puts both on one audit trail.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">One audit trail</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">A kit dispensed at a site traces back to the batch record that released it, with every signature on the way.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M16 19v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM21 19v-1a4 4 0 0 0-3-3.9M15.5 3.2a3.5 3.5 0 0 1 0 6.7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Sized for a small team</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Start with one study on Geoclin IRT. Add Geoclin ERP when you move into manufacturing and launch.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h8M16 18h4M16 4v4M8 10v4M14 16v4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Your rules, under control</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Every default is a setting. IT proposes a change, QA countersigns, and nothing takes effect before both have signed.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="products" style="background: #FFFFFF; padding-block: clamp(64px, 8vw, 120px)">
+<div style="max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px"><h2 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 500; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.08; letter-spacing: -0.035em; text-wrap: balance">Two products. One sign-in, one record.</h2><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A5676; max-width: 620px; text-wrap: pretty">Buy the one you need now. They share roles, electronic signatures and the audit trail, so the second one is an extension, not a new project.</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 16px; gap: 24px">
+<article id="irt" style="background: #F5F7FB; border-radius: 28px; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 22px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 12px; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: 0.08em"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true" style="flex: none"><path d="M41 16A9 9 0 0 0 32 7H16A9 9 0 0 0 7 16V32A9 9 0 0 0 16 41H32A9 9 0 0 0 41 32V24H31" fill="none" stroke="#0B1230" stroke-width="5.5" stroke-linejoin="round"></path><circle cx="24" cy="24" r="4.2" fill="#1F5FE0"></circle></svg>GEOCLIN <span style="font-weight: 300">IRT</span></div>
+<h3 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance">Every kit, every site, every arm in balance.</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Randomisation and trial supply for blinded and open label studies.</p>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-size: 14px"><span style="color: #4A5676">Subjects randomised</span><span style="font-weight: 600; font-variant-numeric: tabular-nums">164 of 240</span></div>
+<div style="height: 8px; border-radius: 999px; background: #DCE3F2; overflow: hidden"><div style="width: 68%; height: 100%; background: #1F5FE0; border-radius: 999px"></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; color: #4A5676"><span>14 sites active</span><span>388 kits at sites</span><span>2 shipments to approve</span></div>
+</div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.45; color: #0B1230"><li style="display: flex; gap: 12px; align-items: flex-start"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none"><path d="M5 12l4.5 4.5L19 7" fill="none" stroke="#1F5FE0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Randomisation with stratification, checked by double entry</span></li><li style="display: flex; gap: 12px; align-items: flex-start"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none"><path d="M5 12l4.5 4.5L19 7" fill="none" stroke="#1F5FE0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Site and depot resupply, with supply manager approval of every shipment</span></li><li style="display: flex; gap: 12px; align-items: flex-start"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none"><path d="M5 12l4.5 4.5L19 7" fill="none" stroke="#1F5FE0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Dispensing, returns and destruction at site</span></li><li style="display: flex; gap: 12px; align-items: flex-start"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none"><path d="M5 12l4.5 4.5L19 7" fill="none" stroke="#1F5FE0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Emergency unblinding, signed and reported</span></li><li style="display: flex; gap: 12px; align-items: flex-start"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none"><path d="M5 12l4.5 4.5L19 7" fill="none" stroke="#1F5FE0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Signed records filed to your eTMF</span></li></ul>
+<a href="irt.html#film" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: #1F5FE0; font-weight: 600; font-size: 16px; text-decoration: none"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="#1F5FE0" stroke-width="1.75"></circle><path d="M10 8l6 4-6 4z" fill="#1F5FE0"></path></svg>Watch the Geoclin IRT film, three minutes</a>
+</article>
+<article id="erp" style="background: #F5F7FB; border-radius: 28px; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 22px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 12px; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: 0.08em"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true" style="flex: none"><path d="M41 16A9 9 0 0 0 32 7H16A9 9 0 0 0 7 16V32A9 9 0 0 0 16 41H32A9 9 0 0 0 41 32V24H31" fill="none" stroke="#0B1230" stroke-width="5.5" stroke-linejoin="round"></path><circle cx="24" cy="24" r="4.2" fill="#1F5FE0"></circle></svg>GEOCLIN <span style="font-weight: 300">ERP</span></div>
+<h3 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance">Every batch, every market, one system.</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Pharma operations for clinical stage and commercial companies in the EU and US.</p>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-size: 14px"><span style="color: #4A5676">Batch B24071</span><span style="font-weight: 600">Waiting for QP release</span></div>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px"><div style="height: 8px; border-radius: 999px; background: #1F5FE0"></div><div style="height: 8px; border-radius: 999px; background: #1F5FE0"></div><div style="height: 8px; border-radius: 999px; background: #1F5FE0"></div><div style="height: 8px; border-radius: 999px; background: #0A1640"></div><div style="height: 8px; border-radius: 999px; background: #DCE3F2"></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; color: #4A5676"><span>Plan</span><span>Make</span><span>Test</span><span style="color: #0B1230; font-weight: 600">QP release</span><span>Ship</span></div>
+</div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.45; color: #0B1230"><li style="display: flex; gap: 12px; align-items: flex-start"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none"><path d="M5 12l4.5 4.5L19 7" fill="none" stroke="#1F5FE0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Demand and supply planning</span></li><li style="display: flex; gap: 12px; align-items: flex-start"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none"><path d="M5 12l4.5 4.5L19 7" fill="none" stroke="#1F5FE0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Manufacturing and electronic batch records</span></li><li style="display: flex; gap: 12px; align-items: flex-start"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none"><path d="M5 12l4.5 4.5L19 7" fill="none" stroke="#1F5FE0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Quality release and QP certification</span></li><li style="display: flex; gap: 12px; align-items: flex-start"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none"><path d="M5 12l4.5 4.5L19 7" fill="none" stroke="#1F5FE0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Distribution and serialisation</span></li><li style="display: flex; gap: 12px; align-items: flex-start"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none"><path d="M5 12l4.5 4.5L19 7" fill="none" stroke="#1F5FE0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Finance, from purchase order to month end close</span></li></ul>
+<a href="erp.html#film" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: #1F5FE0; font-weight: 600; font-size: 16px; text-decoration: none"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="#1F5FE0" stroke-width="1.75"></circle><path d="M10 8l6 4-6 4z" fill="#1F5FE0"></path></svg>Watch the Geoclin ERP film, three minutes</a>
+</article>
+</div>
+</div>
+</section>
+
+<section id="data" style="background: #F2F5FB; padding-block: clamp(64px, 8vw, 120px)">
+<div style="max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 64px">
+<h2 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 500; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.08; letter-spacing: -0.035em; text-wrap: balance; flex: 1 1 420px; max-width: 640px">Every kit on the record, sorted as the work happens.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A5676; max-width: 620px; text-wrap: pretty; flex: 1 1 360px; max-width: 480px">Kits move in the order the work happens: shipped, received, dispensed, returned. Geoclin files each one against its lot, site and status when the step is signed, so a count is a query, not a reconciliation.</p>
+</div>
+<div style="background: #FFFFFF; border-radius: 28px; padding: clamp(20px, 3vw, 40px); display: flex; flex-direction: column; gap: 22px">
+<canvas data-motion="sort" role="img" aria-label="240 kits shown as ticks. They start in the order they were handled, then sort into five groups: 84 at depot, 62 at site, 58 dispensed, 24 returned and 12 in quarantine." style="width: 100%; height: 170px; display: block"></canvas>
+<div style="display: flex; flex-wrap: wrap; gap: 10px 32px; font-size: 14px; color: #4A5676; border-top: 1px solid #E6ECF8; padding-top: 18px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #1F5FE0"></span>At depot</div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #62B0F5"></span>At site</div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #0A1640"></span>Dispensed</div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #B4BFD6"></span>Returned</div>
+<div style="display: flex; align-items: center; gap: 8px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #E8A200"></span>Quarantine</div>
+<div style="margin-left: auto">One tick, one kit. Lot B24071, sample data.</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF; padding-block: clamp(64px, 8vw, 120px)">
+<div style="max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px"><h2 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 500; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.08; letter-spacing: -0.035em; text-wrap: balance">One record travels with the medicine.</h2><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A5676; max-width: 620px; text-wrap: pretty">Follow one kit back to the batch that made it. Six steps, two products, no spreadsheet in between.</p></div>
+<div style="position: relative">
+<div class="trk" aria-hidden="true" style="position: absolute; left: 7px; right: 15%; top: 6px; height: 2px; background: #DCE3F2"><span class="run" style="position: absolute; left: 100%; top: -4px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: #1F5FE0; box-shadow: 0 0 0 5px rgba(31,95,224,0.18)"></span></div>
+<ol style="position: relative; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); gap: 32px 24px">
+<li style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 50%; box-sizing: border-box; background: #FFFFFF; border: 2px solid #1F5FE0"></span>
+<span style="font-size: 13px; font-weight: 600; color: #1F5FE0">Geoclin ERP</span>
+<span style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 18px; color: #0B1230; letter-spacing: -0.01em">Batch made</span>
+<span style="font-size: 14px; line-height: 1.45; color: #4A5676; font-variant-numeric: tabular-nums">Batch B24071, electronic batch record</span>
+</li>
+<li style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 50%; box-sizing: border-box; background: #FFFFFF; border: 2px solid #1F5FE0"></span>
+<span style="font-size: 13px; font-weight: 600; color: #1F5FE0">Geoclin ERP</span>
+<span style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 18px; color: #0B1230; letter-spacing: -0.01em">QP release</span>
+<span style="font-size: 14px; line-height: 1.45; color: #4A5676; font-variant-numeric: tabular-nums">Signed by the QP, 2 December</span>
+</li>
+<li style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 50%; box-sizing: border-box; background: #FFFFFF; border: 2px solid #1F5FE0"></span>
+<span style="font-size: 13px; font-weight: 600; color: #1F5FE0">Geoclin ERP</span>
+<span style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 18px; color: #0B1230; letter-spacing: -0.01em">Shipped to depot</span>
+<span style="font-size: 14px; line-height: 1.45; color: #4A5676; font-variant-numeric: tabular-nums">1,200 kits, 2 to 8 °C, logger attached</span>
+</li>
+<li style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 50%; box-sizing: border-box; background: #FFFFFF; border: 2px solid #1F5FE0"></span>
+<span style="font-size: 13px; font-weight: 600; color: #1F5FE0">Geoclin IRT</span>
+<span style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 18px; color: #0B1230; letter-spacing: -0.01em">Shipment approved</span>
+<span style="font-size: 14px; line-height: 1.45; color: #4A5676; font-variant-numeric: tabular-nums">SH-0147, supply manager signature</span>
+</li>
+<li style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 50%; box-sizing: border-box; background: #FFFFFF; border: 2px solid #1F5FE0"></span>
+<span style="font-size: 13px; font-weight: 600; color: #1F5FE0">Geoclin IRT</span>
+<span style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 18px; color: #0B1230; letter-spacing: -0.01em">Received at site</span>
+<span style="font-size: 14px; line-height: 1.45; color: #4A5676; font-variant-numeric: tabular-nums">Site 304 Lyon, 24 kits, no excursion</span>
+</li>
+<li style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 50%; box-sizing: border-box; background: #1F5FE0; box-shadow: 0 0 0 6px rgba(31,95,224,0.16)"></span>
+<span style="font-size: 13px; font-weight: 600; color: #1F5FE0">Geoclin IRT</span>
+<span style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 18px; color: #0B1230; letter-spacing: -0.01em">Kit dispensed</span>
+<span style="font-size: 14px; line-height: 1.45; color: #4A5676; font-variant-numeric: tabular-nums">Kit 004-1182, signed at the visit</span>
+</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section style="background: #F2F5FB; padding-block: clamp(64px, 8vw, 120px)">
+<div style="max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 32px">
+<div style="display: flex; flex-direction: column; gap: 16px"><h2 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 500; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.08; letter-spacing: -0.035em; text-wrap: balance">Screens that say what happens next.</h2><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A5676; max-width: 620px; text-wrap: pretty">Every screen opens with the next step and who must take it. One task per screen, readable on a tablet at the site.</p></div>
+<div role="group" aria-label="Product screens" style="display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: #DCE3F2"><button type="button" data-pick="irt" aria-pressed="true" style="font: 600 15px Inter, system-ui, sans-serif; border: 0; border-radius: 999px; min-height: 44px; padding: 0 22px; cursor: pointer; background: #0A1640; color: #FFFFFF">Geoclin IRT</button><button type="button" data-pick="erp" aria-pressed="false" style="font: 600 15px Inter, system-ui, sans-serif; border: 0; border-radius: 999px; min-height: 44px; padding: 0 22px; cursor: pointer; background: transparent; color: #0A1640">Geoclin ERP</button></div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 24px; padding: clamp(16px, 2.4vw, 32px); box-shadow: 0 30px 60px -30px rgba(10,22,64,0.35); display: flex; flex-direction: column; gap: 18px; font-size: 14px">
+<div data-tab="irt">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="background: #0A1640; color: #FFFFFF; border-radius: 14px; padding: 16px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px">
+<span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #9BE4FF; box-shadow: 0 0 0 5px rgba(155,228,255,0.2); flex: none"></span>
+<p style="margin: 0; flex: 1 1 320px; font-size: 15px; line-height: 1.45"><strong style="font-weight: 600">Next:</strong> approve 2 shipments. Site 304 Lyon has 6 days of cover left.</p>
+<button type="button" style="font: 600 14px Inter, system-ui, sans-serif; background: #FFFFFF; color: #050A24; border: 0; border-radius: 10px; min-height: 44px; padding: 0 18px">Review shipments</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; color: #4A5676">Subjects randomised</div>
+<div style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">164</div>
+<div style="font-size: 13px; color: #4A5676; display: flex; align-items: center; gap: 6px">of 240 cap</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; color: #4A5676">Sites active</div>
+<div style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">14</div>
+<div style="font-size: 13px; color: #4A5676; display: flex; align-items: center; gap: 6px">of 18 planned</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; color: #4A5676">Kits at sites</div>
+<div style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">388</div>
+<div style="font-size: 13px; color: #4A5676; display: flex; align-items: center; gap: 6px">across 14 sites</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; color: #4A5676">Lowest cover</div>
+<div style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">6 days</div>
+<div style="font-size: 13px; color: #4A5676; display: flex; align-items: center; gap: 6px"><span style="display: inline-flex; align-items: center; gap: 6px; color: #8A5300; font-weight: 500; white-space: nowrap"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style="flex: none"><path d="M12 4l9 16H3zM12 10v4M12 17v.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg>Site 304 Lyon</span></div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 16px">
+<section style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; gap: 16px; min-width: 0; ">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px"><h2 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: -0.01em">Enrolment against plan</h2><div style="font-size: 13px; color: #4A5676">Subjects randomised, cumulative</div></div>
+<svg viewBox="0 0 560 276" role="img" aria-label="Line chart. 164 subjects randomised by December 2026 against a plan of 160, on the way to 240 by June 2027." style="width: 100%; height: auto; display: block; font-family: Inter, system-ui, sans-serif">
+<g stroke="#E6ECF8" stroke-width="1"><path d="M40 240H530M40 166.7H530M40 93.3H530M40 20H530"></path></g>
+<g fill="#4A5676" font-size="12"><text x="30" y="244" text-anchor="end">0</text><text x="30" y="171" text-anchor="end">80</text><text x="30" y="97" text-anchor="end">160</text><text x="30" y="24" text-anchor="end">240</text>
+<text x="40" y="264" text-anchor="middle">Mar</text><text x="138" y="264" text-anchor="middle">Jun</text><text x="236" y="264" text-anchor="middle">Sep</text><text x="334" y="264" text-anchor="middle">Dec</text><text x="432" y="264" text-anchor="middle">Mar</text><text x="530" y="264" text-anchor="middle">Jun</text></g>
+<path d="M40 225.3L530 20" fill="none" stroke="#4A5676" stroke-width="1.5" stroke-dasharray="6 4"></path>
+<text x="530" y="78" text-anchor="end" font-size="12" fill="#4A5676">Plan, 240 by June</text>
+<polygon points="40.0,236.3 72.7,226.2 105.3,213.4 138.0,197.8 170.7,179.5 203.4,159.3 236.0,140.1 268.7,119.9 301.4,103.4 334.0,89.7 334,240 40,240" fill="#1F5FE0" opacity="0.1"></polygon>
+<polyline points="40.0,236.3 72.7,226.2 105.3,213.4 138.0,197.8 170.7,179.5 203.4,159.3 236.0,140.1 268.7,119.9 301.4,103.4 334.0,89.7" fill="none" stroke="#1F5FE0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></polyline>
+<circle cx="334" cy="89.7" r="5" fill="#1F5FE0" stroke="#FFFFFF" stroke-width="2"></circle>
+<text x="346" y="111.7" font-size="13" font-weight="600" fill="#0B1230">164 randomised</text>
+<circle cx="40.0" cy="236.3" r="12" fill="transparent"><title>Mar 2026: 4 randomised</title></circle><circle cx="72.7" cy="226.2" r="12" fill="transparent"><title>Apr 2026: 15 randomised</title></circle><circle cx="105.3" cy="213.4" r="12" fill="transparent"><title>May 2026: 29 randomised</title></circle><circle cx="138.0" cy="197.8" r="12" fill="transparent"><title>Jun 2026: 46 randomised</title></circle><circle cx="170.7" cy="179.5" r="12" fill="transparent"><title>Jul 2026: 66 randomised</title></circle><circle cx="203.4" cy="159.3" r="12" fill="transparent"><title>Aug 2026: 88 randomised</title></circle><circle cx="236.0" cy="140.1" r="12" fill="transparent"><title>Sep 2026: 109 randomised</title></circle><circle cx="268.7" cy="119.9" r="12" fill="transparent"><title>Oct 2026: 131 randomised</title></circle><circle cx="301.4" cy="103.4" r="12" fill="transparent"><title>Nov 2026: 149 randomised</title></circle><circle cx="334.0" cy="89.7" r="12" fill="transparent"><title>Dec 2026: 164 randomised</title></circle>
+</svg>
+</section>
+<section style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; gap: 16px; min-width: 0; ">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px"><h2 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: -0.01em">Shipments waiting for you</h2><div style="font-size: 13px; color: #4A5676">2 to approve</div></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 14px 0; border-top: 1px solid #EDF1F9">
+<div style="flex: 1 1 200px; min-width: 0"><div style="font-weight: 600">SH-0147 to Site 304 Lyon</div><div style="font-size: 13px; color: #4A5676">24 kits, raised by the resupply run. Needed by 23 December.</div></div>
+<div style="display: flex; gap: 8px"><button type="button" style="font: 600 14px Inter, system-ui, sans-serif; background: #1F5FE0; color: #FFFFFF; border: 0; border-radius: 10px; min-height: 44px; padding: 0 18px">Approve</button><button type="button" style="font: 600 14px Inter, system-ui, sans-serif; background: #FFFFFF; color: #0B1230; border: 1px solid #C5D0E8; border-radius: 10px; min-height: 44px; padding: 0 18px">Open</button></div>
+</div><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 14px 0; border-top: 1px solid #EDF1F9">
+<div style="flex: 1 1 200px; min-width: 0"><div style="font-weight: 600">SH-0148 to Site 312 Kraków</div><div style="font-size: 13px; color: #4A5676">12 kits, raised by the resupply run. Needed by 29 December.</div></div>
+<div style="display: flex; gap: 8px"><button type="button" style="font: 600 14px Inter, system-ui, sans-serif; background: #1F5FE0; color: #FFFFFF; border: 0; border-radius: 10px; min-height: 44px; padding: 0 18px">Approve</button><button type="button" style="font: 600 14px Inter, system-ui, sans-serif; background: #FFFFFF; color: #0B1230; border: 1px solid #C5D0E8; border-radius: 10px; min-height: 44px; padding: 0 18px">Open</button></div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div data-tab="erp" hidden>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="background: #0A1640; color: #FFFFFF; border-radius: 14px; padding: 16px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px">
+<span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #9BE4FF; box-shadow: 0 0 0 5px rgba(155,228,255,0.2); flex: none"></span>
+<p style="margin: 0; flex: 1 1 320px; font-size: 15px; line-height: 1.45"><strong style="font-weight: 600">Next:</strong> batch B24071 is ready for QP release once deviation DV-0031 is closed.</p>
+<button type="button" style="font: 600 14px Inter, system-ui, sans-serif; background: #FFFFFF; color: #050A24; border: 0; border-radius: 10px; min-height: 44px; padding: 0 18px">Open batch B24071</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; color: #4A5676">Batches in progress</div>
+<div style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">7</div>
+<div style="font-size: 13px; color: #4A5676; display: flex; align-items: center; gap: 6px">3 in manufacture, 4 in testing</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; color: #4A5676">Waiting for QP release</div>
+<div style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">2</div>
+<div style="font-size: 13px; color: #4A5676; display: flex; align-items: center; gap: 6px"><span style="display: inline-flex; align-items: center; gap: 6px; color: #8A5300; font-weight: 500; white-space: nowrap"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style="flex: none"><path d="M12 4l9 16H3zM12 10v4M12 17v.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg>Oldest waiting 4 days</span></div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; color: #4A5676">Purchase orders open</div>
+<div style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">14</div>
+<div style="font-size: 13px; color: #4A5676; display: flex; align-items: center; gap: 6px">3 due this week</div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; color: #4A5676">Month end close</div>
+<div style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.1; letter-spacing: -0.03em">Day 3 of 5</div>
+<div style="font-size: 13px; color: #4A5676; display: flex; align-items: center; gap: 6px">November 2026 ledger</div>
+</div>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 16px; gap: 12px">
+<li style="background: #F7F9FD; border: 1px solid #DCE3F2; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 26px; height: 26px; border-radius: 50%; background: #E6ECF8; color: #0A1640; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; flex: none">1</span><span style="font-weight: 600; flex: 1">Plan</span><span style="color: #4A5676; font-size: 13px">2</span></div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 10px; padding: 10px 12px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">B24080</div><div style="font-size: 13px; color: #4A5676">GC-101 20 mg tablets. Starts 12 January.</div></div>
+</li>
+<li style="background: #F7F9FD; border: 1px solid #DCE3F2; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 26px; height: 26px; border-radius: 50%; background: #E6ECF8; color: #0A1640; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; flex: none">2</span><span style="font-weight: 600; flex: 1">Make</span><span style="color: #4A5676; font-size: 13px">3</span></div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 10px; padding: 10px 12px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">B24077</div><div style="font-size: 13px; color: #4A5676">Bulk at the Cork manufacturer. Day 4 of 9.</div></div>
+</li>
+<li style="background: #F7F9FD; border: 1px solid #DCE3F2; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 26px; height: 26px; border-radius: 50%; background: #E6ECF8; color: #0A1640; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; flex: none">3</span><span style="font-weight: 600; flex: 1">Test</span><span style="color: #4A5676; font-size: 13px">4</span></div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 10px; padding: 10px 12px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">B24074</div><div style="font-size: 13px; color: #4A5676">Quality control. 6 of 9 tests passed.</div></div>
+</li>
+<li style="background: #F7F9FD; border: 1px solid #DCE3F2; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 26px; height: 26px; border-radius: 50%; background: #0A1640; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; flex: none">4</span><span style="font-weight: 600; flex: 1">QP release</span><span style="color: #4A5676; font-size: 13px">2</span></div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 10px; padding: 10px 12px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">B24071</div><div style="font-size: 13px; color: #4A5676">Waiting on deviation DV-0031.</div></div>
+</li>
+<li style="background: #F7F9FD; border: 1px solid #DCE3F2; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 26px; height: 26px; border-radius: 50%; background: #E6ECF8; color: #0A1640; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; flex: none">5</span><span style="font-weight: 600; flex: 1">Ship</span><span style="color: #4A5676; font-size: 13px">1</span></div>
+<div style="background: #FFFFFF; border: 1px solid #DCE3F2; border-radius: 10px; padding: 10px 12px"><div style="font-weight: 600; font-variant-numeric: tabular-nums">B24066</div><div style="font-size: 13px; color: #4A5676">To the US distributor. Leaves 22 December.</div></div>
+</li>
+</ol>
+</div>
+</div>
+</div>
+<p style="margin: 0; font-size: 14px; color: #4A5676">Screens shown with sample data.</p>
+</div>
+</section>
+
+<section id="compliance" style="background: #FFFFFF; padding-block: clamp(64px, 8vw, 120px)">
+<div style="max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px"><h2 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 500; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.08; letter-spacing: -0.035em; text-wrap: balance">Built for inspection.</h2><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A5676; max-width: 620px; text-wrap: pretty">Designed for 21 CFR Part 11 and EU Annex 11, with the evidence your QA group will ask for.</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; gap: 44px 40px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M6 11h12v9H6zM9 11V8a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Electronic signatures</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Every signed step records who signed, when, and what they confirmed, with the password entered again.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 13h6M9 17h6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Audit trail</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Records are added and read, never edited or deleted. Audit trail review is part of the system.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M16 19v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM21 19v-1a4 4 0 0 0-3-3.9M15.5 3.2a3.5 3.5 0 0 1 0 6.7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Two signatures on every setting</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">IT proposes a change and QA countersigns it. The change waits until both have signed.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Blinding protected</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Arm data stays with the unblinded role. Emergency unblinding is signed, timed and reported.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M9 3h6v4l4 4v10H5V11l4-4zM9 14l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Validation pack</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Requirements traced to tests, with executed evidence for your QA group to review and sign.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M3 21V9l9-5 9 5v12M7 21v-8h10v8M7 17h10" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Hosted in Ireland</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Hosted in the EU by default, with a backup every night, checked by checksum.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="how" style="background: #F2F5FB; padding-block: clamp(64px, 8vw, 120px)">
+<div style="max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 16px"><h2 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 500; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.08; letter-spacing: -0.035em; text-wrap: balance">From demo to first patient in four steps.</h2><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A5676; max-width: 620px; text-wrap: pretty">Set-up and support come from people who have run clinical and commercial supply.</p></div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 16px; gap: 32px">
+<li style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #0B1230; padding-top: 18px">
+<span style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 15px; color: #1F5FE0">Step 1</span>
+<h3 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Demo</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Thirty minutes on a blinded study and a batch, with your questions.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #0B1230; padding-top: 18px">
+<span style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 15px; color: #1F5FE0">Step 2</span>
+<h3 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Study build</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Your protocol becomes a study configuration, with your settings signed off.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #0B1230; padding-top: 18px">
+<span style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 15px; color: #1F5FE0">Step 3</span>
+<h3 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Your acceptance</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">You run acceptance on your own study before anything goes live.</p>
+</li>
+<li style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #0B1230; padding-top: 18px">
+<span style="font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 15px; color: #1F5FE0">Step 4</span>
+<h3 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Go live</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Sites are activated, the depot is connected and the support desk is open.</p>
+</li>
+</ol>
+</div>
+</section>
+
+<section id="demo" style="background: radial-gradient(90% 120% at 20% 0%, #10246B 0%, #081238 50%, #050A24 100%); color: #FFFFFF; padding-block: clamp(64px, 8vw, 120px)">
+<div style="max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 500; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.08; letter-spacing: -0.035em; text-wrap: balance; color: #FFFFFF">See a study and a batch run from start to finish.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A5676; max-width: 620px; text-wrap: pretty; color: #C9D6F5">30 minutes, your questions, no slides unless you ask for them.</p>
+<p style="margin: 0; font-size: 16px; color: #C9D6F5">Prices on request. Write to <a href="mailto:info@geoclin.com" style="color: #9BE4FF">info@geoclin.com</a></p>
+</div>
+<form id="demoform" novalidate style="flex: 1 1 380px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border-radius: 24px; padding: clamp(22px, 3vw, 36px); display: flex; flex-direction: column; gap: 16px; margin: 0">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="dn" style="font-size: 14px; font-weight: 500; color: #0B1230">Name</label><input id="dn" name="name" type="text" autocomplete="name" required style="font: 400 16px Inter, system-ui, sans-serif; color: #0B1230; background: #FFFFFF; border: 1px solid #C5D0E8; border-radius: 12px; min-height: 50px; padding: 0 14px; box-sizing: border-box; width: 100%"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="de" style="font-size: 14px; font-weight: 500; color: #0B1230">Work email</label><input id="de" name="email" type="email" autocomplete="email" required style="font: 400 16px Inter, system-ui, sans-serif; color: #0B1230; background: #FFFFFF; border: 1px solid #C5D0E8; border-radius: 12px; min-height: 50px; padding: 0 14px; box-sizing: border-box; width: 100%"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="dc" style="font-size: 14px; font-weight: 500; color: #0B1230">Company</label><input id="dc" name="company" type="text" autocomplete="organization" required style="font: 400 16px Inter, system-ui, sans-serif; color: #0B1230; background: #FFFFFF; border: 1px solid #C5D0E8; border-radius: 12px; min-height: 50px; padding: 0 14px; box-sizing: border-box; width: 100%"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="dw" style="font-size: 14px; font-weight: 500; color: #0B1230">What are you running?</label><select id="dw" style="font: 400 16px Inter, system-ui, sans-serif; color: #0B1230; background: #FFFFFF; border: 1px solid #C5D0E8; border-radius: 12px; min-height: 50px; padding: 0 14px; box-sizing: border-box; width: 100%"><option>A clinical study</option><option>Commercial supply</option><option>Both</option></select></div>
+<button type="submit" style="font: 600 16px Inter, system-ui, sans-serif; cursor: pointer; background: #1F5FE0; color: #FFFFFF; border: 0; border-radius: 999px; min-height: 52px; margin-top: 6px">Book a demo</button>
+</form>
+</div>
+</section>
+
+<footer class="ft" style="background: #050A24; color: #A9B7DC; padding-block: 56px 40px; border-top: 1px solid rgba(255,255,255,0.1)">
+<div style="max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; display: flex; flex-direction: column; gap: 40px; font-size: 15px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px 64px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 320px"><div style="display: flex; align-items: center; gap: 11px; color: #FFFFFF; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: 0.08em"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true" style="flex: none"><path d="M41 16A9 9 0 0 0 32 7H16A9 9 0 0 0 7 16V32A9 9 0 0 0 16 41H32A9 9 0 0 0 41 32V24H31" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round"></path><circle cx="24" cy="24" r="4.2" fill="#9BE4FF"></circle></svg>GEOCLIN</div><div style="line-height: 1.5">Geoclin IRT and Geoclin ERP. From first patient to global launch.</div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px">
+<div style="display: flex; flex-direction: column; gap: 10px"><div style="color: #FFFFFF; font-weight: 600">Products</div><a href="irt.html" style="color: #A9B7DC; text-decoration: none">Geoclin IRT</a><a href="erp.html" style="color: #A9B7DC; text-decoration: none">Geoclin ERP</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><div style="color: #FFFFFF; font-weight: 600">Company</div><a href="#compliance" style="color: #A9B7DC; text-decoration: none">Compliance</a><a href="#demo" style="color: #A9B7DC; text-decoration: none">Book a demo</a><a href="mailto:info@geoclin.com" style="color: #A9B7DC; text-decoration: none">info@geoclin.com</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><div style="color: #FFFFFF; font-weight: 600">Legal</div><a href="privacy.html" style="color: #A9B7DC; text-decoration: none">Privacy notice</a><div>No cookies, no trackers</div></div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 14px"><div>Geoclin is a brand of Viaclin Limited, registered in Ireland, company number 820040. Registered office: Fenero, Block D, Tyrrelstown Plaza, Dublin 15, D15 K4PY, Ireland</div><div>Daingean Uí Chúis, Co. Kerry, Ireland</div></div>
+</div>
+</footer>
+
+</div>
+<script>
+// The demo form opens the visitor's own email app. To post to a server instead, set formEndpoint.
+var formEndpoint = '';
+var demoAddress = 'info@geoclin.com';
+class DCLogic { constructor() { this.props = {}; this.state = {}; } setState() {} }
+class Component extends DCLogic {
+  componentDidMount() { this.boot(); this.bootSort(); }
+  componentWillUnmount() { this.dead = true; cancelAnimationFrame(this.raf); cancelAnimationFrame(this.raf2); }
+  boot() {
+    if (this.dead) return;
+    const c = document.querySelector('canvas[data-motion]');
+    if (!c || !c.clientWidth) { this.raf = requestAnimationFrame(() => this.boot()); return; }
+    const ctx = c.getContext('2d');
+    const N = 8, pts = [];
+    for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) for (let k = 0; k < N; k++)
+      pts.push([i / (N - 1) * 2 - 1, j / (N - 1) * 2 - 1, k / (N - 1) * 2 - 1, (i * 7 + j * 13 + k * 29) % 17]);
+    const still = matchMedia('(prefers-reduced-motion: reduce)');
+    const draw = (ms) => {
+      const dpr = Math.min(2, window.devicePixelRatio || 1), W = c.clientWidth, H = c.clientHeight;
+      if (c.width !== Math.round(W * dpr)) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); }
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      const t = still.matches ? 9 : ms / 1000;
+      ctx.globalCompositeOperation = 'lighter';
+      const hy = H * 0.66, f = W * 0.55;
+      ctx.save(); ctx.translate(W * 0.82, hy + 26); ctx.scale(1, 0.09);
+      const hg = ctx.createRadialGradient(0, 0, 0, 0, 0, W * 0.62);
+      hg.addColorStop(0, 'rgba(90,170,255,0.55)'); hg.addColorStop(1, 'rgba(40,100,255,0)');
+      ctx.fillStyle = hg; ctx.beginPath(); ctx.arc(0, 0, W * 0.62, 0, 6.2832); ctx.fill(); ctx.restore();
+      for (let zi = 0; zi < 40; zi++) {
+        const z = Math.pow(1.075, zi);
+        for (let xi = 0; xi <= 130; xi++) {
+          const x = (xi / 130 * 2 - 1) * (1.0 + z * 0.95);
+          const wv = 0.1 * Math.sin(x * 1.5 + t * 0.7 + zi * 0.33) + 0.06 * Math.sin(x * 3.4 - t * 0.5 + z * 1.7);
+          const px = W * 0.5 + x * f / z, py = hy + (0.36 - wv) * f / z;
+          if (px < 0 || px > W || py > H) continue;
+          const a = Math.min(0.95, (0.16 + Math.max(0, wv) * 4.5) * (0.45 + 0.75 * px / W) * Math.min(1, 0.5 + z * 0.12));
+          const sz = Math.max(0.9, 2.6 / Math.sqrt(z));
+          ctx.fillStyle = 'rgba(80,160,255,' + a.toFixed(3) + ')';
+          ctx.fillRect(px, py, sz, sz);
+        }
+      }
+      const wide = W > 820;
+      const cx = wide ? W * 0.785 : W * 0.5, cy = wide ? H * 0.45 : H * 0.84, R = wide ? Math.min(W * 0.15, H * 0.25) : Math.min(W * 0.26, H * 0.17);
+      const ay = t * 0.22, ax = 0.5 + 0.1 * Math.sin(t * 0.3);
+      const ca = Math.cos(ay), sa = Math.sin(ay), cb = Math.cos(ax), sb = Math.sin(ax);
+      const proj = (p) => {
+        const x = p[0] * ca + p[2] * sa, z0 = -p[0] * sa + p[2] * ca;
+        const y = p[1] * cb - z0 * sb, z = p[1] * sb + z0 * cb;
+        const s = 4.2 / (4.2 + z);
+        return [cx + x * R * s, cy + y * R * s, s, z];
+      };
+      const bl = ctx.createRadialGradient(cx, cy, 0, cx, cy, R * 2.2);
+      bl.addColorStop(0, 'rgba(60,120,255,0.30)'); bl.addColorStop(1, 'rgba(40,100,255,0)');
+      ctx.fillStyle = bl; ctx.beginPath(); ctx.arc(cx, cy, R * 2.2, 0, 6.2832); ctx.fill();
+      ctx.strokeStyle = 'rgba(140,190,255,0.22)'; ctx.lineWidth = 0.8; ctx.beginPath();
+      for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) {
+        const u = i / (N - 1) * 2 - 1, v = j / (N - 1) * 2 - 1;
+        const ends = [[[u, v, -1], [u, v, 1]], [[u, -1, v], [u, 1, v]], [[-1, u, v], [1, u, v]]];
+        for (const e of ends) { const a = proj(e[0]), b = proj(e[1]); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); }
+      }
+      ctx.stroke();
+      for (const p of pts) {
+        const q = proj(p);
+        const sp = Math.pow(Math.max(0, Math.sin(t * 0.9 + p[3] * 0.74)), 8);
+        const a = (0.42 + 0.58 * sp) * (0.5 + 0.5 * (1 - (q[3] + 1.8) / 3.6));
+        ctx.fillStyle = 'rgba(200,238,255,' + a.toFixed(3) + ')';
+        ctx.beginPath(); ctx.arc(q[0], q[1], (1.5 + 2.2 * sp) * q[2], 0, 6.2832); ctx.fill();
+      }
+      const pr = R * (0.92 + 0.05 * Math.sin(t * 0.9));
+      ctx.save(); ctx.translate(cx, cy); ctx.scale(1.3, 0.8);
+      const g = ctx.createRadialGradient(0, 0, 0, 0, 0, pr);
+      g.addColorStop(0, wide ? 'rgba(240,250,255,1)' : 'rgba(200,235,255,0.4)'); g.addColorStop(0.22, wide ? 'rgba(200,235,255,0.85)' : 'rgba(160,210,255,0.28)');
+      g.addColorStop(0.55, 'rgba(110,180,255,0.32)'); g.addColorStop(1, 'rgba(40,100,255,0)');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, pr, 0, 6.2832); ctx.fill(); ctx.restore();
+      ctx.globalCompositeOperation = 'source-over';
+    };
+    const loop = (ms) => { if (this.dead) return; draw(ms); if (!still.matches) this.raf = requestAnimationFrame(loop); };
+    still.addEventListener('change', () => { cancelAnimationFrame(this.raf); this.raf = requestAnimationFrame(loop); });
+    this.raf = requestAnimationFrame(loop);
+  }
+  bootSort() {
+    if (this.dead) return;
+    const c = document.querySelector('canvas[data-motion="sort"]');
+    if (!c || !c.clientWidth) { this.raf2 = requestAnimationFrame(() => this.bootSort()); return; }
+    const ctx = c.getContext('2d');
+    const still = matchMedia('(prefers-reduced-motion: reduce)');
+    const groups = [['#1F5FE0', 84], ['#62B0F5', 62], ['#0A1640', 58], ['#B4BFD6', 24], ['#E8A200', 12]];
+    const kits = [];
+    groups.forEach((g, gi) => { for (let k = 0; k < g[1]; k++) kits.push({ g: gi }); });
+    const n = kits.length;
+    kits.forEach((k, i) => { k.sorted = i; k.key = (i * 7919 + 13 * ((i * i) % 97)) % 1009; k.h = 0.5 + 0.5 * (((i * 37) % 11) / 10); });
+    kits.slice().sort((a, b) => a.key - b.key).forEach((k, i) => { k.mixed = i; });
+    const ease = (u) => u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
+    const draw = (ms) => {
+      const dpr = Math.min(2, window.devicePixelRatio || 1), W = c.clientWidth, H = c.clientHeight;
+      if (c.width !== Math.round(W * dpr)) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); }
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+      const t = still.matches ? 7 : (ms / 1000) % 12;
+      const gap = Math.min(28, W * 0.03), stepM = W / n, stepS = (W - gap * 4) / n, tw = Math.max(1.5, stepS * 0.62), top = 34, full = H - top;
+      let shown = 0;
+      for (const k of kits) {
+        const d = k.sorted / n * 1.3;
+        const u = t < 3 ? 0 : t < 6.3 ? ease(Math.min(1, Math.max(0, (t - 3 - d) / 1.6))) : t < 10 ? 1 : 1 - ease(Math.min(1, (t - 10) / 1.6));
+        const x = k.mixed * stepM * (1 - u) + (k.sorted * stepS + k.g * gap) * u;
+        const h = full * (k.h * (1 - u) + u);
+        ctx.fillStyle = groups[k.g][0];
+        ctx.fillRect(x, H - h, tw, h);
+        shown += u;
+      }
+      const a = Math.max(0, shown / n * 2 - 1);
+      if (a > 0) {
+        ctx.font = '600 15px Inter, system-ui, sans-serif'; ctx.textBaseline = 'alphabetic';
+        let start = 0;
+        groups.forEach((g, gi) => {
+          ctx.fillStyle = 'rgba(11,18,48,' + a.toFixed(2) + ')';
+          ctx.fillText(String(g[1]), start * stepS + gi * gap, 20);
+          start += g[1];
+        });
+      }
+    };
+    const loop = (ms) => { if (this.dead) return; draw(ms); if (!still.matches) this.raf2 = requestAnimationFrame(loop); };
+    still.addEventListener('change', () => { cancelAnimationFrame(this.raf2); this.raf2 = requestAnimationFrame(loop); });
+    this.raf2 = requestAnimationFrame(loop);
+  }
+  renderVals() {
+    const irt = (this.state && this.state.tab) !== 'erp';
+    return {
+      isIrt: irt, isErp: !irt,
+      pickIrt: () => this.setState({ tab: 'irt' }), pickErp: () => this.setState({ tab: 'erp' }),
+      irtBg: irt ? '#0A1640' : 'transparent', irtInk: irt ? '#FFFFFF' : '#0A1640',
+      erpBg: irt ? 'transparent' : '#0A1640', erpInk: irt ? '#0A1640' : '#FFFFFF',
+    };
+  }
+}
+new Component().componentDidMount();
+document.querySelectorAll('[data-pick]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var pick = b.getAttribute('data-pick');
+    document.querySelectorAll('[data-tab]').forEach(function (t) { t.hidden = t.getAttribute('data-tab') !== pick; });
+    document.querySelectorAll('[data-pick]').forEach(function (o) {
+      var on = o === b; o.setAttribute('aria-pressed', on ? 'true' : 'false');
+      o.style.background = on ? '#0A1640' : 'transparent'; o.style.color = on ? '#FFFFFF' : '#0A1640';
+    });
+  });
+});
+document.getElementById('demoform').addEventListener('submit', function (e) {
+  var f = e.target;
+  if (!f.reportValidity()) { e.preventDefault(); return; }
+  var d = { name: f.name.value, email: f.email.value, company: f.company.value, running: document.getElementById('dw').value };
+  if (formEndpoint) { f.action = formEndpoint; f.method = 'post'; return; }
+  e.preventDefault();
+  var text = 'Name: ' + d.name + '\nWork email: ' + d.email + '\nCompany: ' + d.company + '\nRunning: ' + d.running + '\n\nPlease send me times for a 30 minute demo.';
+  location.href = 'mailto:' + demoAddress + '?subject=' + encodeURIComponent('Demo request from ' + d.company) + '&body=' + encodeURIComponent(text);
+});
+</script>
+</body>
+</html>
