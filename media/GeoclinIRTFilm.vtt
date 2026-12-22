@@ -1,0 +1,152 @@
+WEBVTT
+
+00:00:00.620 --> 00:00:03.210
+Geoclin IRT.
+
+00:00:06.730 --> 00:00:10.840
+Geoclin IRT is an interactive
+response technology system,
+
+00:00:10.950 --> 00:00:12.850
+also called RTSM.
+
+00:00:13.400 --> 00:00:16.180
+It decides which patient
+receives which treatment,
+
+00:00:16.230 --> 00:00:20.260
+and it makes sure the right kit is
+at the right site at the right time.
+
+00:00:25.010 --> 00:00:28.610
+Most IRT systems are custom
+builds for each study.
+
+00:00:29.030 --> 00:00:32.730
+That means a long set-up, a
+change order for every amendment,
+
+00:00:32.780 --> 00:00:35.920
+and supply data that sits
+apart from quality and finance.
+
+00:00:36.370 --> 00:00:40.110
+Geoclin IRT takes a different route.
+
+00:00:42.620 --> 00:00:44.320
+Start with randomisation.
+
+00:00:44.530 --> 00:00:47.330
+Lists are stratified
+and approved before use.
+
+00:00:47.430 --> 00:00:50.930
+Site staff randomise a
+patient in the site portal.
+
+00:00:51.150 --> 00:00:53.530
+And if a site cannot supply every arm,
+
+00:00:53.580 --> 00:00:58.550
+it randomises no one, so a refusal
+reveals nothing about the treatment.
+
+00:01:02.610 --> 00:01:04.150
+Next, supply.
+
+00:01:04.360 --> 00:01:08.920
+Geoclin IRT works out what each
+site needs and proposes resupply.
+
+00:01:09.440 --> 00:01:12.780
+Every shipment waits for
+approval by your supply manager.
+
+00:01:12.900 --> 00:01:15.550
+Lot numbers are masked from blinded users,
+
+00:01:15.600 --> 00:01:18.330
+and the timing of a shipment
+gives no hint of the arm.
+
+00:01:22.600 --> 00:01:26.800
+At each visit, site staff
+confirm the kit they hand over.
+
+00:01:27.260 --> 00:01:31.810
+Expiry dates, temperature excursions
+and returns are handled on one screen
+
+00:01:31.860 --> 00:01:33.060
+per patient.
+
+00:01:33.300 --> 00:01:37.940
+Where you prefer, kits are
+destroyed at site with no returns.
+
+00:01:40.760 --> 00:01:42.730
+If a patient's safety depends on it,
+
+00:01:42.780 --> 00:01:45.420
+an investigator can unblind one subject.
+
+00:01:45.530 --> 00:01:48.880
+Access is controlled and
+every view is recorded.
+
+00:01:49.300 --> 00:01:51.540
+The rest of the study stays blind.
+
+00:01:54.640 --> 00:01:58.080
+At the end, every kit is
+reconciled site by site,
+
+00:01:58.130 --> 00:02:00.550
+and the study is closed with signatures.
+
+00:02:06.640 --> 00:02:09.950
+Geoclin IRT supports
+your trial master file.
+
+00:02:10.480 --> 00:02:15.280
+Signed records are filed to your eTMF
+with a checksum and the TMF artefact
+
+00:02:15.330 --> 00:02:18.130
+name, and the eTMF reference is kept.
+
+00:02:18.220 --> 00:02:21.620
+Unblinded records wait until
+the study is unblinded.
+
+00:02:22.580 --> 00:02:24.900
+Each study is a configuration package,
+
+00:02:24.950 --> 00:02:26.210
+not new code.
+
+00:02:26.410 --> 00:02:30.880
+A simulator tests the design and
+writes its own acceptance test.
+
+00:02:31.210 --> 00:02:35.810
+And any change to a setting needs
+sign-off from both IT and QA.
+
+00:02:38.640 --> 00:02:43.050
+Geoclin IRT shares one audit
+trail with Geoclin ERP,
+
+00:02:43.100 --> 00:02:47.260
+so a kit dispensed at a site traces
+back to the batch that released it.
+
+00:02:50.590 --> 00:02:52.110
+Geoclin IRT.
+
+00:02:52.160 --> 00:02:55.230
+For more information, visit geoclin.com,
+
+00:02:55.490 --> 00:02:58.070
+or write to info@geoclin.com.
+
