@@ -3,53 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Geoclin: randomisation, trial supply and pharma ERP for emerging biotech</title>
+<title>Geoclin: IRT, trial supply and pharma ERP for biotech</title>
 <meta name="description" content="Geoclin IRT randomises patients and keeps every site supplied. Geoclin ERP plans, makes, releases and ships the product. One platform, built for emerging biotech.">
 <link rel="canonical" href="https://geoclin.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Geoclin">
-<meta property="og:title" content="Geoclin: randomisation, trial supply and pharma ERP for emerging biotech">
+<meta property="og:title" content="Geoclin: IRT, trial supply and pharma ERP for biotech">
 <meta property="og:description" content="Geoclin IRT randomises patients and keeps every site supplied. Geoclin ERP plans, makes, releases and ships the product. One platform, built for emerging biotech.">
 <meta property="og:url" content="https://geoclin.com/">
 <meta property="og:image" content="https://geoclin.com/media/GeoclinShare.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Geoclin. Planning with Purpose.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="touchicon.png">
+<meta name="theme-color" content="#050A24">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://geoclin.com/#organisation","name":"Geoclin","legalName":"Viaclin Limited","url":"https://geoclin.com/","logo":"https://geoclin.com/touchicon.png","email":"info@geoclin.com","vatID":"IE4754731LH"},{"@type":"WebSite","@id":"https://geoclin.com/#website","url":"https://geoclin.com/","name":"Geoclin","inLanguage":"en-IE","publisher":{"@id":"https://geoclin.com/#organisation"}}]}</script>
 <style>
 @font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:Sora;src:url(fonts/sora.woff2) format("woff2");font-weight:100 800;font-display:swap}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1F5FE0;outline-offset:2px}
-header a:focus-visible,#demo a:focus-visible,footer a:focus-visible{outline-color:#9BE4FF}
+.nv a:focus-visible,.hero a:focus-visible,.hero button:focus-visible,#demo a:focus-visible,footer a:focus-visible{outline-color:#9BE4FF}
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0B1230;background:#FFFFFF}
 a{color:#1F5FE0}a:hover{color:#0B1230}
 .nv a:hover,.ft a:hover{color:#FFFFFF}
 .run{animation:run 9s linear infinite}
 @keyframes run{from{left:0}to{left:100%}}
 @media (prefers-reduced-motion: reduce){.run{animation:none}}
-@media (max-width: 1100px){.trk{display:none}}
+.paused .run{animation-play-state:paused}
+.trail{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media (max-width: 1100px){.trk{display:none}.trail{grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr))}}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:12px;z-index:20;background:#FFFFFF;color:#0B1230;padding:12px 18px;border-radius:10px;font-weight:600}
+.ft a{padding-block:4px;margin-block:-4px}
+.motion{font:600 14px/1 Inter,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+@media (prefers-reduced-motion: reduce){.motion{display:none}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div style="overflow-x: clip">
 
-<header style="position: relative; min-height: 780px; background: radial-gradient(110% 90% at 76% 34%, #10246B 0%, #081238 46%, #050A24 100%); color: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+<main>
+<div class="hero" style="position: relative; min-height: 780px; background: radial-gradient(110% 90% at 76% 34%, #10246B 0%, #081238 46%, #050A24 100%); color: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
 <canvas data-motion="lattice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
-<nav class="nv" aria-label="Main" style="position: relative; max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; width: 100%; padding-block: 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px">
-<a href="#top" style="display: flex; align-items: center; gap: 11px; color: #FFFFFF; text-decoration: none; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: 0.08em"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true" style="flex: none"><path d="M41 16A9 9 0 0 0 32 7H16A9 9 0 0 0 7 16V32A9 9 0 0 0 16 41H32A9 9 0 0 0 41 32V24H31" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round"></path><circle cx="24" cy="24" r="4.2" fill="#9BE4FF"></circle></svg>GEOCLIN</a>
+<header style="position: relative; width: 100%"><nav class="nv" aria-label="Main" style="position: relative; max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; width: 100%; padding-block: 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px">
+<a href="/" style="display: flex; align-items: center; gap: 11px; color: #FFFFFF; text-decoration: none; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: 0.08em"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true" style="flex: none"><path d="M41 16A9 9 0 0 0 32 7H16A9 9 0 0 0 7 16V32A9 9 0 0 0 16 41H32A9 9 0 0 0 41 32V24H31" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round"></path><circle cx="24" cy="24" r="4.2" fill="#9BE4FF"></circle></svg>GEOCLIN</a>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 30px">
 <a href="irt.html" style="color: #C9D6F5; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">Geoclin IRT</a><a href="erp.html" style="color: #C9D6F5; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">Geoclin ERP</a><a href="#compliance" style="color: #C9D6F5; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">Compliance</a><a href="#how" style="color: #C9D6F5; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">How it works</a>
 <a href="#demo" style="display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 26px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px; min-height: 44px; padding: 0 20px; font-size: 15px; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.4)">Book a demo</a>
 </div>
-</nav>
-<div id="top" style="position: relative; max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; width: 100%; padding-block: clamp(56px, 9vw, 120px) 220px; display: flex; flex-direction: column; gap: 26px; flex: 1">
+</nav></header>
+<div id="main" tabindex="-1" style="outline: none; position: relative; max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; width: 100%; padding-block: clamp(56px, 9vw, 120px) 220px; display: flex; flex-direction: column; gap: 26px; flex: 1">
 <h1 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 500; font-size: clamp(42px, 6.2vw, 84px); line-height: 1.02; letter-spacing: -0.035em; max-width: 720px; text-wrap: balance">Planning with Purpose.</h1>
 <p style="margin: 0; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.55; color: #C9D6F5; max-width: 520px; text-wrap: pretty">Geoclin IRT randomises patients and keeps every site supplied. Geoclin ERP plans, makes, releases and ships the product. One platform, built for emerging biotech.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="#demo" style="display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 26px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px; background: #FFFFFF; color: #050A24">Book a demo</a><a href="#products" style="display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 26px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.4)">See the products</a></div>
+<div><button class="motion" type="button" data-pause>Pause motion</button></div>
 </div>
-</header>
+</div>
 
 <section style="background: #FFFFFF; padding-block: clamp(72px, 9vw, 140px) clamp(40px, 5vw, 72px)">
 <div style="max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; display: flex; flex-direction: column; gap: clamp(40px, 5vw, 72px)">
@@ -58,17 +71,17 @@ a{color:#1F5FE0}a:hover{color:#0B1230}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 10px">
 <div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
-<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">One sign-in</h3>
+<h2 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">One sign-in</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Open both products with one account and one code. Each keeps a full audit trail of its own.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M16 19v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM21 19v-1a4 4 0 0 0-3-3.9M15.5 3.2a3.5 3.5 0 0 1 0 6.7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
-<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Sized for a small team</h3>
+<h2 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Sized for a small team</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Start with one study on Geoclin IRT. Add Geoclin ERP when you move into manufacturing and launch.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <div style="color: #1F5FE0; display: flex"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" style="flex: none"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h8M16 18h4M16 4v4M8 10v4M14 16v4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
-<h3 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Your rules, under control</h3>
+<h2 style="margin: 4px 0 0; font-family: Sora, system-ui, sans-serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Your rules, under control</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A5676">Every default is a setting. IT proposes a change, QA countersigns, and nothing takes effect before both have signed.</p>
 </div>
 </div>
@@ -122,6 +135,7 @@ a{color:#1F5FE0}a:hover{color:#0B1230}
 <div style="display: flex; align-items: center; gap: 8px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #B4BFD6"></span>Returned</div>
 <div style="display: flex; align-items: center; gap: 8px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #E8A200"></span>Quarantine</div>
 <div style="margin-left: auto">One tick, one kit. Lot B24071, sample data.</div>
+<button class="motion" type="button" data-pause>Pause motion</button>
 </div>
 </div>
 </div>
@@ -132,7 +146,7 @@ a{color:#1F5FE0}a:hover{color:#0B1230}
 <div style="display: flex; flex-direction: column; gap: 16px"><h2 style="margin: 0; font-family: Sora, system-ui, sans-serif; font-weight: 500; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.08; letter-spacing: -0.035em; text-wrap: balance">The batch number travels with the medicine.</h2><p style="margin: 0; font-size: 18px; line-height: 1.55; color: #4A5676; max-width: 620px; text-wrap: pretty">Each kit belongs to a numbered packaging batch in Geoclin IRT. Look up that number in Geoclin ERP to open the batch record.</p></div>
 <div style="position: relative">
 <div class="trk" aria-hidden="true" style="position: absolute; left: 7px; right: 15%; top: 6px; height: 2px; background: #DCE3F2"><span class="run" style="position: absolute; left: 100%; top: -4px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: #1F5FE0; box-shadow: 0 0 0 5px rgba(31,95,224,0.18)"></span></div>
-<ol style="position: relative; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); gap: 32px 24px">
+<ol style="position: relative; list-style: none; margin: 0; padding: 0; display: grid; gap: 32px 24px" class="trail">
 <li style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
 <span aria-hidden="true" style="width: 14px; height: 14px; border-radius: 50%; box-sizing: border-box; background: #FFFFFF; border: 2px solid #1F5FE0"></span>
 <span style="font-size: 13px; font-weight: 600; color: #1F5FE0">Geoclin ERP</span>
@@ -380,6 +394,7 @@ a{color:#1F5FE0}a:hover{color:#0B1230}
 </div>
 </section>
 
+</main>
 <footer class="ft" style="background: #050A24; color: #A9B7DC; padding-block: 56px 40px; border-top: 1px solid rgba(255,255,255,0.1)">
 <div style="max-width: calc(1200px + 2 * clamp(20px, 5vw, 80px)); margin: 0 auto; padding-inline: clamp(20px, 5vw, 80px); box-sizing: border-box; display: flex; flex-direction: column; gap: 40px; font-size: 15px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px 64px">
@@ -390,7 +405,7 @@ a{color:#1F5FE0}a:hover{color:#0B1230}
 <div style="display: flex; flex-direction: column; gap: 10px"><div style="color: #FFFFFF; font-weight: 600">Legal</div><a href="privacy.html" style="color: #A9B7DC; text-decoration: none">Privacy notice</a><div>No cookies, no trackers</div></div>
 </div>
 </div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 14px"><div>Geoclin is a brand of Viaclin Limited, registered in Ireland, company number 820040. Registered office: Fenero, Block D, Tyrrelstown Plaza, Dublin 15, D15 K4PY, Ireland</div><div>Daingean Uí Chúis, Co. Kerry, Ireland</div></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 14px"><div>Geoclin is a brand of Viaclin Limited, registered in Ireland, company number 820040. Registered office: Fenero, Block D, Tyrrelstown Plaza, Dublin 15, D15 K4PY, Ireland. VAT number IE4754731LH</div><div>Daingean Uí Chúis, Co. Kerry, Ireland</div></div>
 </div>
 </footer>
 
@@ -399,6 +414,7 @@ a{color:#1F5FE0}a:hover{color:#0B1230}
 // The demo form opens the visitor's own email app. To post to a server instead, set formEndpoint.
 var formEndpoint = '';
 var demoAddress = 'info@geoclin.com';
+var motionPaused = false;
 class DCLogic { constructor() { this.props = {}; this.state = {}; } setState() {} }
 class Component extends DCLogic {
   componentDidMount() { this.boot(); this.bootSort(); }
@@ -472,8 +488,9 @@ class Component extends DCLogic {
       ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, pr, 0, 6.2832); ctx.fill(); ctx.restore();
       ctx.globalCompositeOperation = 'source-over';
     };
-    const loop = (ms) => { if (this.dead) return; draw(ms); if (!still.matches) this.raf = requestAnimationFrame(loop); };
+    const loop = (ms) => { if (this.dead) return; draw(ms); if (!still.matches && !motionPaused) this.raf = requestAnimationFrame(loop); };
     still.addEventListener('change', () => { cancelAnimationFrame(this.raf); this.raf = requestAnimationFrame(loop); });
+    document.addEventListener('playmotion', () => { cancelAnimationFrame(this.raf); this.raf = requestAnimationFrame(loop); });
     this.raf = requestAnimationFrame(loop);
   }
   bootSort() {
@@ -516,8 +533,9 @@ class Component extends DCLogic {
         });
       }
     };
-    const loop = (ms) => { if (this.dead) return; draw(ms); if (!still.matches) this.raf2 = requestAnimationFrame(loop); };
+    const loop = (ms) => { if (this.dead) return; draw(ms); if (!still.matches && !motionPaused) this.raf2 = requestAnimationFrame(loop); };
     still.addEventListener('change', () => { cancelAnimationFrame(this.raf2); this.raf2 = requestAnimationFrame(loop); });
+    document.addEventListener('playmotion', () => { cancelAnimationFrame(this.raf2); this.raf2 = requestAnimationFrame(loop); });
     this.raf2 = requestAnimationFrame(loop);
   }
   renderVals() {
@@ -549,6 +567,14 @@ document.getElementById('demoform').addEventListener('submit', function (e) {
   e.preventDefault();
   var text = 'Name: ' + d.name + '\nWork email: ' + d.email + '\nCompany: ' + d.company + '\nRunning: ' + d.running + '\n\nPlease send me times for a 30 minute demo.';
   location.href = 'mailto:' + demoAddress + '?subject=' + encodeURIComponent('Demo request from ' + d.company) + '&body=' + encodeURIComponent(text);
+});
+document.querySelectorAll('[data-pause]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    motionPaused = !motionPaused;
+    document.documentElement.classList.toggle('paused', motionPaused);
+    document.querySelectorAll('[data-pause]').forEach(function (o) { o.textContent = motionPaused ? 'Play motion' : 'Pause motion'; });
+    if (!motionPaused) document.dispatchEvent(new Event('playmotion'));
+  });
 });
 </script>
 </body>
